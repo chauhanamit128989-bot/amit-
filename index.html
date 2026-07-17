@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chauhan Amit</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#00c6ff);
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    font-size:70px;
+    color:#fff;
+    text-transform:uppercase;
+    letter-spacing:6px;
+    animation:
+        glow 2s ease-in-out infinite alternate,
+        float 3s ease-in-out infinite;
+}
+
+p{
+    margin-top:20px;
+    color:#fff;
+    font-size:24px;
+    letter-spacing:2px;
+    animation:fade 2s infinite;
+}
+
+.line{
+    width:0;
+    height:4px;
+    margin:20px auto;
+    background:#00e5ff;
+    animation:lineGrow 2s forwards;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #00e5ff,
+                    0 0 20px #00e5ff,
+                    0 0 40px #00e5ff;
+    }
+    to{
+        text-shadow:0 0 20px #00e5ff,
+                    0 0 40px #00e5ff,
+                    0 0 80px #00e5ff;
+    }
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+@keyframes fade{
+    0%,100%{opacity:0.5;}
+    50%{opacity:1;}
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+@keyframes lineGrow{
+    from{width:0;}
+    to{width:220px;}
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>Chauhan Amit</h1>
+    <div class="line"></div>
+    <p>Welcome to My Personal Web Page</p>
+</div>
+
+</body>
+</html>
